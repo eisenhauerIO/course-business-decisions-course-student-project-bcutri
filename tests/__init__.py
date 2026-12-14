@@ -1,1 +1,1 @@
-"""Test suite for student project."""
+"""Tests for the project."""
